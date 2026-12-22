@@ -1,6 +1,6 @@
 # VIT_CAT
 
-The project has completed multiple local/W&B experiments with custom ViT, CoaT, and Swin backbones.
+The project has completed multiple W&B experiments with custom ViT, CoaT, and Swin backbones.
 
 Observed best-stage results from local run summaries:
 
